@@ -9,7 +9,7 @@ $lines += "Host      : $env:COMPUTERNAME"
 $lines += ""
 
 # ── Recent critical/error events in System log ───────────────────────────────
-$lines += "[SYSTEM LOG — CRITICAL & ERROR (last 7 days)]"
+$lines += "[SYSTEM LOG CRITICAL & ERROR (last 7 days)]"
 try {
     $events = Get-WinEvent -FilterHashtable @{
         LogName   = 'System'
