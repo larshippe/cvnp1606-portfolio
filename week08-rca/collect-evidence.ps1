@@ -21,9 +21,10 @@ try {
             $lines += "  $($_.TimeCreated.ToString('yyyy-MM-dd HH:mm:ss'))  ID:$($_.Id.ToString().PadLeft(5))  $($_.ProviderName) — $($_.LevelDisplayName)"
         }
     } else {
-        $lines += "  No Critical or Error events found in the last 7 days."
+        $lines += "No Critical or Error events found in the last 7 days."
     }
-} catch { $lines += "  Could not query event log: $($_.Exception.Message)" }
+} catch { $lines += "Could not query event log: $($_.Exception.Message)" 
+    }
 $lines += ""
 
 # ── Unexpected shutdown events (6008/41) ─────────────────────────────────────
