@@ -25,7 +25,7 @@ if (Test-Path $hrPath) {
     }
     $lines += "  " + ("-" * 60)
 } else {
-    $lines += "  health-report.ps1 : NOT FOUND â€” create this file as required by the assignment"
+    $lines += "  health-report.ps1 : NOT FOUND ”
 }
 $lines += ""
 
@@ -35,7 +35,7 @@ $outPath = Join-Path $PSScriptRoot "health-report-output.txt"
 if (Test-Path $outPath) {
     $lines += "  health-report-output.txt : FOUND ($((Get-Item $outPath).Length) bytes)"
 } else {
-    $lines += "  health-report-output.txt : NOT FOUND â€” run: .\health-report.ps1 | Out-File health-report-output.txt"
+    $lines += "  health-report-output.txt : NOT FOUND ”
 }
 $lines += ""
 
