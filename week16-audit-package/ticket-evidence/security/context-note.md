@@ -1,1 +1,3 @@
 from: [week-14-security-baseline](https://github.com/larshippe/cvnp1606-portfolio/tree/main/week14-security-baseline)
+
+This week was focused on making sure a device is up to standards for a companies enrollment through Entra and Intune. I had to secure several pieces of evidence through commands and screenshots and document them and write a BitLocker SOP. All of this was done while making sure evidence I submit to show the work is properly done doesn't have personal data within it. This shows I know how to keep sensitive data safe and secure the proper evidence for Entra and Intune enrollment.
