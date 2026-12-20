@@ -1,1 +1,5 @@
+## Section A
+Windows Hello for Business replaces a simple password with a PIN or some form of Biometric sign-in. This is what Windows Hello does normally but now it has been extended to businesses with ways to manage this information. This allows businesses to have easy sign-in using an employee specific PIN or their biometrics to sign into devices. It is stronger than a password because all the information is stored locally and not within an exploitable server and is protected through TPM.
 
+## Section B
+Windows LAPS is an admin password manager. This allows each Windows device to have a set of rotating local admin passwords. This increases the security through not having one local admin password and stops malicious individuals from signing into every machine if they guess the local machine password. In specifics to ACME's local kiosks, this allows them to have a local shared password on a machine that changes regularly which also doesn't expose the other machines if the password is compromised.
