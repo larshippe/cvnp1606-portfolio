@@ -1,1 +1,1 @@
-This week was completed using instructor provided screenshots instead of setting up an Intune trial account.
+This week was completed using instructor provided evidence in place of setting up a tenant myself due to not being able to obtain live Intune access.
