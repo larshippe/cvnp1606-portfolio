@@ -1,0 +1,13 @@
+
+
+ComputerName           : 192.168.73.254
+RemoteAddress          : 192.168.73.254
+RemotePort             : 445
+InterfaceAlias         : Ethernet0
+SourceAddress          : 192.168.73.132
+PingSucceeded          : False
+PingReplyDetails (RTT) : 0 ms
+TcpTestSucceeded       : False
+
+
+
