@@ -17,9 +17,15 @@ Fourth: [Ticket B](https://github.com/larshippe/cvnp1606-portfolio/tree/main/mid
 * Device Manager
 * Windows Update for updating drivers
 
-## Ticket D -- Tools Used and findings:
+## Ticket D -- Tools Used, findings, message to Marcus:
 * Powershell
 * This shows that while the IP is normal and everything is correct within here, the file share server is unreachable from Marcus' PC. This needs to be escalated as I could not fix it with the permissions that I have.
+### Message to Marcus
+Hello Marcus,
+
+We have found a configuration issue within your device which is stopping your device from working properly. In 1 hour a technician will connect with you to resolve the issue. Once the issue is resolved we will notify you when you are able to access the shared files again.
+
+Have a pleasant day, ACME IT Department
 
 ## Ticket B -- Tools Used & Before and After:
 * Task Manager
