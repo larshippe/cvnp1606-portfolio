@@ -1,9 +1,20 @@
 ## Prioritization:
 
-First: Ticket A. Account lockout effects the whole shift instead of just an individual which stops work from happening entirely.
+First: [Ticket A](https://github.com/larshippe/cvnp1606-portfolio/tree/main/midterm-service-desk/ticketA). Account lockout effects the whole shift instead of just an individual which stops work from happening entirely.
 
-Second: Ticket C: There is a hard deadline here. This ticket must completed within 2 hours since receiving it.
+Second: [Ticket C](https://github.com/larshippe/cvnp1606-portfolio/tree/main/midterm-service-desk/ticketC): There is a hard deadline here. This ticket must completed within 2 hours since receiving it.
 
-Third: Ticket D: A machine that doesn't have internet access cannot work which stops the work flow. The others are more pressing matters. Ticket A is a whole shift and Ticket C is time sensitive.
+Third: [Ticket D](https://github.com/larshippe/cvnp1606-portfolio/tree/main/midterm-service-desk/ticketD): A machine that doesn't have internet access cannot work which stops the work flow. The others are more pressing matters. Ticket A is a whole shift and Ticket C is time sensitive.
 
-Fourth: Ticket B: A slow machine is the lowest priority. It needs to be fixed but the others stop work. This just slows it.
+Fourth: [Ticket B](https://github.com/larshippe/cvnp1606-portfolio/tree/main/midterm-service-desk/ticketB): A slow machine is the lowest priority. It needs to be fixed but the others stop work. This just slows it.
+
+## Ticket A -- Tools Used:
+* Administrator PowerShell window -- Get-LocalUser
+* lusrmgc.msc (Local Users and Groups)
+* Event Viewer -> Windows Logs -> System -> Filter by Event Id 4740 and 4625
+
+## Ticket C -- Tools Used:
+
+## Ticket D -- Tools Used:
+
+## Ticket B -- Tools Used:
