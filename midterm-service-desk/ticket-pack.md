@@ -21,7 +21,13 @@ Fourth: [Ticket B](https://github.com/larshippe/cvnp1606-portfolio/tree/main/mid
 * Powershell
 * This shows that while the IP is normal and everything is correct within here, the file share server is unreachable from Marcus' PC. This needs to be escalated as I could not fix it with the permissions that I have.
 
-## Ticket B -- Tools Used:
+## Ticket B -- Tools Used & Before and After:
 * Task Manager
 * Resource Monitor
 * Task Scheduler
+### Before
+Desktop Window Manager at top of CPU usage, high in Memory usage
+VMtools at high usage within startup apps on task manager
+In task scheduler there is a log-in script which starts onedrive.
+### After
+Disabled VMtools in task manager to free up computing power.
