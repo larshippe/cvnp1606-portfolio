@@ -17,6 +17,11 @@ Fourth: [Ticket B](https://github.com/larshippe/cvnp1606-portfolio/tree/main/mid
 * Device Manager
 * Windows Update for updating drivers
 
-## Ticket D -- Tools Used:
+## Ticket D -- Tools Used and findings:
+* Powershell
+* This shows that while the IP is normal and everything is correct within here, the file share server is unreachable from Marcus' PC. This needs to be escalated as I could not fix it with the permissions that I have.
 
 ## Ticket B -- Tools Used:
+* Task Manager
+* Resource Monitor
+* Task Scheduler
