@@ -1,0 +1,2 @@
+## What is happening
+Marcus cannot access shared drives, internal sites, or any ACME systems from his workstation. His machine shows “No internet” in the system tray even though every other machine on his desk is working. He was able to use the machine yesterday. His mandatory IT onboarding forms — only accessible via the internal HR portal — must be submitted by end of business today or his system access will not be activated.
