@@ -14,6 +14,8 @@ Fourth: [Ticket B](https://github.com/larshippe/cvnp1606-portfolio/tree/main/mid
 * Event Viewer -> Windows Logs -> System -> Filter by Event Id 4740 and 4625
 
 ## Ticket C -- Tools Used:
+* Device Manager
+* Windows Update for updating drivers
 
 ## Ticket D -- Tools Used:
 
